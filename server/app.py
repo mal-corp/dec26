@@ -3,7 +3,7 @@ from pydantic import BaseModel, Field, ConfigDict
 from threading import Lock
 import re
 
-app = FastAPI(title='E2EE Lab relay')
+app = FastAPI(title='Secure')
 rooms = {}
 lock = Lock()
 
@@ -31,10 +31,10 @@ def post(room: str, message: Envelope):
         raise HTTPException(400, 'Invalid envelope')
     with lock:
         if room not in rooms and len(rooms) >= 32:
-            raise HTTPException(507, 'Lab room limit')
+            raise HTTPException(507, 'room limit')
         entries = rooms.setdefault(room, [])
         if len(entries) >= 500:
-            raise HTTPException(507, 'Lab message limit; restart relay')
+            raise HTTPException(507, 'message limit; restart relay')
         if any(e['message']['id'] == message.id for e in entries):
             raise HTTPException(409, 'Duplicate ID')
         item = {'seq': len(entries)+1, 'message': message.model_dump()}

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "E2EE Research Lab",
+  "name": "ЮЗГУ",
   "version": "0.2.0",
-  "description": "Учебный стенд сквозного шифрования сообщений",
+  "description": "Сквозное шифрование",
   "action": {
     "default_title": "E2EE Lab"
   },
