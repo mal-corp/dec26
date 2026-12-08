@@ -1,1 +1,101 @@
-*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#17233b;font:16px system-ui,sans-serif}main{max-width:860px;margin:40px auto;padding:0 20px}header{margin-bottom:24px}h1{font-size:36px;margin:8px 0}h2{font-size:20px;margin-top:0}section{background:white;border:1px solid #dbe3ec;border-radius:12px;padding:24px;margin:16px 0}label{display:block;margin:12px 0}input,textarea{display:block;width:100%;padding:10px;border:1px solid #aebdcb;border-radius:6px;margin-top:5px;font:inherit}button{background:#244c79;color:white;border:0;border-radius:6px;padding:10px 14px;cursor:pointer;font:inherit}button:disabled{opacity:.5;cursor:default}.actions{display:flex;flex-wrap:wrap;gap:8px}#messages{min-height:120px;max-height:320px;overflow:auto;background:#f5f8fb;padding:12px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}footer,small{color:#52657a}p{line-height:1.5}
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #f1f5f9;
+    color: #17233b;
+    font: 16px system-ui, sans-serif
+}
+
+main {
+    max-width: 860px;
+    margin: 40px auto;
+    padding: 0 20px
+}
+
+header {
+    margin-bottom: 24px
+}
+
+h1 {
+    font-size: 36px;
+    margin: 8px 0
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 0
+}
+
+section {
+    background: white;
+    border: 1px solid #dbe3ec;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 16px 0
+}
+
+label {
+    display: block;
+    margin: 12px 0
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aebdcb;
+    border-radius: 6px;
+    margin-top: 5px;
+    font: inherit
+}
+
+button {
+    background: #244c79;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 14px;
+    cursor: pointer;
+    font: inherit
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: default
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+
+#messages {
+    min-height: 120px;
+    max-height: 320px;
+    overflow: auto;
+    background: #f5f8fb;
+    padding: 12px;
+    border-radius: 8px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 13px
+}
+
+footer,
+small {
+    color: #704ad0
+}
+
+p {
+    line-height: 1.5
+}

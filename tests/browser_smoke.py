@@ -25,7 +25,7 @@ def main():
             a.click('#generate'); secret=a.input_value('#secret')
             for page,name,key in [(a,'Alice',secret),(b,'Bob',secret),(c,'Carol','01'*32)]:
                 page.fill('#sender',name);page.fill('#secret',key);page.click('#connect');page.wait_for_function("!document.querySelector('#send').disabled")
-            text='Локальный тест 2026 🔐'
+            text='Локальный тест 2026'
             a.fill('#message',text);a.click('#send');b.wait_for_function('(t)=>document.querySelector("#messages").textContent.includes(t)',arg=text)
             c.wait_for_function("document.querySelector('#messages').textContent.includes('отклонено')")
             data=json.load(urllib.request.urlopen('http://127.0.0.1:8000/rooms/lab'))

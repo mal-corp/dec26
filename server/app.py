@@ -9,12 +9,12 @@ lock = Lock()
 
 class Envelope(BaseModel):
     model_config = ConfigDict(extra='forbid')
-    v: int = Field(ge=1, le=1)
-    room: str = Field(pattern=r'^[A-Za-z0-9_-]{1,64}$')
-    sender: str = Field(min_length=1, max_length=64)
-    id: str = Field(pattern=r'^[a-f0-9-]{36}$')
-    iv: str = Field(pattern=r'^[a-f0-9]{24}$')
-    ciphertext: str = Field(min_length=32, max_length=131104, pattern=r'^[a-f0-9]+$')
+    v = Field(ge=1, le=1)
+    room = Field(pattern=r'^[A-Za-z0-9_-]{1,64}$')
+    sender = Field(min_length=1, max_length=64)
+    id = Field(pattern=r'^[a-f0-9-]{36}$')
+    iv = Field(pattern=r'^[a-f0-9]{24}$')
+    ciphertext = Field(min_length=32, max_length=131104, pattern=r'^[a-f0-9]+$')
 
 def check_room(room):
     if not re.fullmatch(r'[A-Za-z0-9_-]{1,64}', room):
